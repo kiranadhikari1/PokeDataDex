@@ -1,0 +1,26 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+*.local
+
+# Local secrets, private configuration, and development data
+.npmrc
+.vscode/
+.idea/
+credentials.*
+secrets.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
